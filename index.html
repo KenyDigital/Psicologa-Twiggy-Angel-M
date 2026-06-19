@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Presentación Digital - Twiggy Angel</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- QRCode JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #E5E7EB;
+            background-image: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 50%, #ffedd5 100%);
+            background-attachment: fixed;
+        }
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-card { background-color: #FAF8F5; }
+        .text-primary { color: #34263B; }
+        .text-secondary { color: #4A6E91; }
+        .bg-primary { background-color: #4A3B52; }
+        
+        /* Ocultar barra de scroll en popups */
+        ::-webkit-scrollbar { width: 0px; }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen sm:p-4">
+
+    <!-- CONTENEDOR PRINCIPAL -->
+    <div class="w-full sm:max-w-[400px] mx-auto bg-card rounded-[2.5rem] shadow-2xl overflow-hidden relative border border-white/50 pb-8">
+        
+        <!-- Botones Flotantes Superiores -->
+        <a href="#" id="installButton" title="Instalar App" class="absolute top-6 left-6 z-20 w-11 h-11 border border-white/40 rounded-full flex items-center justify-center text-white bg-black/10 backdrop-blur-sm transition-colors hover:bg-black/20">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14zm-5 2c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg>
+        </a>
+
+        <a href="tel:+573235027674" title="Llamar" class="absolute top-6 right-6 z-20 w-11 h-11 border border-white/40 rounded-full flex items-center justify-center text-white bg-black/10 backdrop-blur-sm transition-colors hover:bg-black/20">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.03 21c.76 0 .98-.66.98-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+        </a>
+
+        <!-- Imagen de Portada -->
+        <div class="relative w-full h-[380px]">
+            <img src="https://i.postimg.cc/v85P2t3z/Diseno-sin-titulo-(6).png" alt="Twiggy Angel" class="w-full h-full object-cover object-top">
+            <!-- Difuminado exacto al color de fondo -->
+            <div class="absolute bottom-0 left-0 w-full h-40 bg-gradient-to-t from-[#FAF8F5] via-[#FAF8F5]/80 to-transparent"></div>
+        </div>
+        
+        <!-- Información Personal -->
+        <div class="relative z-10 -mt-10 text-center px-6">
+            <h1 class="font-playfair text-[28px] sm:text-[34px] text-primary tracking-[0.12em] uppercase whitespace-nowrap">Twiggy Angel</h1>
+            <p class="text-[15px] font-bold text-primary tracking-[0.2em] uppercase mt-2">Psicóloga Clínica</p>
+
+            <div class="mt-6 mb-8">
+                <p class="text-[11px] font-bold text-secondary tracking-wider uppercase">Maestrante en Neuropsicología Clínica</p>
+                <p class="text-[9px] text-gray-500 tracking-[0.12em] uppercase mt-1.5 leading-relaxed mx-2">Niños • Adolescentes • Adultos </p>
+            </div>
+            
+            <h2 class="font-playfair text-[20px] font-bold text-primary tracking-wide">Bienestar emocional y salud cognitiva</h2>
+            <p class="text-[12px] text-secondary font-medium mt-4 leading-relaxed px-4">Acompañamiento psicológico y neuropsicológico especializado..</p>
+        </div>
+
+        <!-- Botones de Acción -->
+        <div class="mt-8 px-8 space-y-4">
+            
+            <a href="https://wa.me/573235027674" target="_blank" class="w-full bg-primary text-white py-4 rounded-full flex items-center justify-center gap-3 font-bold text-[12px] tracking-[0.12em] uppercase shadow-[0_8px_20px_rgba(74,59,82,0.25)] hover:bg-[#382d3e] transition-colors">
+                <svg class="w-5 h-5 fill-current text-[#B5E2C4]" viewBox="0 0 24 24"><path d="M12.031 0C5.385 0 0 5.385 0 12.031c0 2.127.554 4.197 1.603 6.012L.156 24l6.115-1.603A11.968 11.968 0 0012.031 24c6.646 0 12.031-5.385 12.031-12.031S18.677 0 12.031 0zm0 21.996c-1.8 0-3.56-.484-5.11-1.404l-.367-.217-3.793.995.996-3.794-.238-.378a9.96 9.96 0 01-1.455-5.167c0-5.512 4.488-10 10-10 5.512 0 10 4.488 10 10 0 5.512-4.488 10-10 10zm5.492-7.514c-.301-.151-1.782-.879-2.058-.98-.276-.101-.478-.151-.679.151-.201.302-.779.98-.955 1.181-.176.202-.352.227-.653.076-1.442-.727-2.585-1.677-3.493-3.14-.176-.282-.019-.434.132-.584.135-.135.301-.352.452-.528.151-.176.201-.302.301-.503.101-.202.05-.378-.025-.529-.075-.151-.679-1.636-.929-2.241-.244-.59-.493-.51-.679-.519-.176-.01-.378-.01-.579-.01a1.1 1.1 0 00-.796.369c-.276.302-1.054 1.031-1.054 2.515s1.079 2.917 1.23 3.118c.151.202 2.126 3.245 5.148 4.55.719.31 1.28.495 1.718.634.721.229 1.378.197 1.895.119.578-.087 1.782-.728 2.032-1.432.251-.704.251-1.308.176-1.432-.075-.126-.276-.202-.577-.353z"/></svg>
+                Agendar por WhatsApp
+            </a>
+
+            <a href="#" id="proceduresButton" class="w-full bg-white border border-[#D6C3E0]/70 text-primary py-4 rounded-full flex items-center justify-center gap-4 font-bold text-[12px] tracking-[0.12em] uppercase shadow-sm hover:bg-[#F5E6CC]/20 transition-colors">
+                <svg class="w-4 h-4 fill-current text-secondary" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                Conoce mis servicios
+            </a>
+
+            <a href="#" id="qrButton" class="w-full bg-white border border-[#D6C3E0]/70 text-primary py-4 rounded-full flex items-center justify-center gap-4 font-bold text-[12px] tracking-[0.12em] uppercase shadow-sm hover:bg-[#F5E6CC]/20 transition-colors">
+                <svg class="w-4 h-4 fill-current text-secondary" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3zm2 2v4h4V5H5zm8-2h8v8h-8V3zm2 2v4h4V5h-4zM3 13h8v8H3v-8zm2 2v4h4v-4H5zm13-2h-3v3h3v-3zm-3 5h-3v3h3v-3zm3 0h3v3h-3v-3zm-3-5h-3v-3h3v3z"/></svg>
+                Compartir
+            </a>
+
+            <a href="#" id="saveContactButton" download="twiggy-angel.vcf" class="w-full bg-white border border-[#D6C3E0]/70 text-primary py-4 rounded-full flex items-center justify-center gap-4 font-bold text-[12px] tracking-[0.12em] uppercase shadow-sm hover:bg-[#F5E6CC]/20 transition-colors">
+                <svg class="w-4 h-4 fill-current text-secondary" viewBox="0 0 24 24"><path d="M21 3H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8 6c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm6 12H2v-1c0-2 4-3.1 6-3.1s6 1.1 6 3.1v1zm3.85-4h-1.64c.3-.54.5-1.14.5-1.78 0-2.21-1.79-4-4-4-.44 0-.85.08-1.23.23.47 1.05.73 2.24.73 3.51 0 1.54-.42 2.97-1.14 4.19.46.2.98.35 1.53.35 2 0 6-1.1 6-3.1v-.4z"/></svg>
+                Guardar Contacto
+            </a>
+        </div>
+
+        <!-- Footer / Contacto -->
+        <div class="mt-4 text-center pb-2">
+            <div class="w-2/3 h-[1px] bg-gray-200 mx-auto mb-6"></div>
+            
+            <a href="mailto:twiggyangelpsicologa@gmail.com" class="text-secondary font-medium flex justify-center items-center gap-2 text-[12px] hover:text-primary transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                twiggyangelpsicologa@gmail.com
+            </a>
+            
+            <div class="mt-6">
+                <p class="text-[10px] text-gray-400 tracking-[0.2em] uppercase mb-3">Conéctate</p>
+                <div class="flex justify-center gap-6 text-[#7c6985]">
+                    <!-- LinkedIn -->
+                    <a href="#" target="_blank" class="hover:text-primary transition-colors">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/psicologatwiggyangel" target="_blank" class="hover:text-primary transition-colors">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <!-- Facebook -->
+                    <a href="#" target="_blank" class="hover:text-primary transition-colors">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         POPUPS & LÓGICA OCULTA
+         ========================================== -->
+
+    <!-- Popup de Instalación -->
+    <div id="installPopup" class="fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-card rounded-2xl p-6 shadow-xl relative max-w-sm w-full border border-[#D6C3E0]">
+            <button id="closeInstallPopup" class="absolute top-2 right-2 text-white bg-primary rounded-full h-8 w-8 flex items-center justify-center text-lg hover:bg-black/80">&times;</button>
+            <h3 class="text-xl font-medium mb-2 font-playfair text-primary text-center">Instalar en tu dispositivo</h3>
+            <p class="text-sm text-gray-600 mb-4 text-center">Accede a mi tarjeta directamente desde tu pantalla de inicio.</p>
+            <div class="text-sm text-gray-700 space-y-2">
+                <p><strong>iOS (Safari):</strong> Toca Compartir (cuadrado con flecha) y selecciona "Añadir a pantalla de inicio".</p>
+                <p><strong>Android (Chrome):</strong> Toca los tres puntos (⋮) y selecciona "Añadir a pantalla de inicio".</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup del Código QR -->
+    <div id="qrPopup" class="fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-card rounded-2xl p-8 pt-6 text-center shadow-xl relative max-w-xs w-full border border-[#D6C3E0]">
+            <button id="closeQrPopup" class="absolute top-2 right-2 text-white bg-primary rounded-full h-8 w-8 flex items-center justify-center text-lg hover:bg-black/80">&times;</button>
+            <h3 class="text-xl font-medium mb-4 font-playfair text-primary">Escanea para Compartir</h3>
+            <div id="qrcode" class="flex justify-center p-2 bg-white rounded-lg shadow-inner mx-auto w-48 h-48 items-center justify-center"></div>
+        </div>
+    </div>
+
+    <!-- Popup de Servicios -->
+    <div id="proceduresPopup" class="fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50 hidden transition-opacity duration-300">
+        <div class="bg-card rounded-2xl p-6 text-center shadow-xl relative max-w-sm w-full border border-[#D6C3E0]">
+            <button id="closeProceduresPopup" class="absolute top-2 right-2 text-white bg-primary rounded-full h-8 w-8 flex items-center justify-center text-lg z-20 hover:bg-black/80">&times;</button>
+            <h3 class="text-2xl font-medium mb-2 font-playfair text-primary">¿Cómo puedo ayudarte?</h3>
+            <p class="text-sm text-gray-600 mb-4">Atención especializada con calidad humana y respaldo científico.</p>
+            <div class="relative w-full h-[250px] mx-auto overflow-hidden rounded-lg">
+                <div id="carousel-slides" class="flex transition-transform duration-500 ease-in-out h-full w-full"></div>
+                <button id="prevBtn" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/40 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-black/60">&#10094;</button>
+                <button id="nextBtn" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/40 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-black/60">&#10095;</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Lógica de Modales
+            const togglePopup = (id, show) => {
+                const el = document.getElementById(id);
+                if(show) el.classList.remove('hidden');
+                else el.classList.add('hidden');
+            };
+
+            // Instalación
+            document.getElementById('installButton').addEventListener('click', (e) => { e.preventDefault(); togglePopup('installPopup', true); });
+            document.getElementById('closeInstallPopup').addEventListener('click', () => togglePopup('installPopup', false));
+
+            // QR
+            let qrGenerated = false;
+            document.getElementById('qrButton').addEventListener('click', (e) => { 
+                e.preventDefault(); 
+                togglePopup('qrPopup', true);
+                if(!qrGenerated) {
+                    new QRCode(document.getElementById("qrcode"), { text: window.location.href, width: 180, height: 180, colorDark: "#34263B", colorLight: "#ffffff" });
+                    qrGenerated = true;
+                }
+            });
+            document.getElementById('closeQrPopup').addEventListener('click', () => togglePopup('qrPopup', false));
+
+            // Servicios / Carrusel
+            const proceduresData = [
+                { title: "Evaluación Neuropsicológica", desc: "Valoración diagnóstica especializada.", img: "https://i.postimg.cc/bY5B25GV/Gemini-Generated-Image-d4j7sjd4j7sjd4j7.png" },
+                { title: "Psicoterapia Individual", desc: "Enfoque clínico personalizado.", img: "https://i.postimg.cc/MHrHWSdw/Gemini-Generated-Image-2zvld12zvld12zvl.png" },
+                { title: "Rehabilitación cognitiva y trastornos del neurodesarrollo", desc: "Intervenciones guiadas para potenciar el óptimo funcionamiento mental.", img: "https://i.postimg.cc/Fs9Vzgp7/Gemini-Generated-Image-6s987o6s987o6s98.png" }
+            ];
+
+            const slidesContainer = document.getElementById('carousel-slides');
+            proceduresData.forEach(item => {
+                const slide = document.createElement('div');
+                slide.className = "min-w-full h-full relative flex flex-col justify-end bg-cover bg-center";
+                slide.style.backgroundImage = `url('${item.img}')`;
+                slide.innerHTML = `<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div><div class="relative z-10 p-5 text-white text-left"><h4 class="font-bold font-playfair text-lg text-[#F5E6CC]">${item.title}</h4><p class="text-xs text-gray-200 mt-1">${item.desc}</p></div>`;
+                slidesContainer.appendChild(slide);
+            });
+
+            let currentSlide = 0;
+            const updateCarousel = () => slidesContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
+            document.getElementById('prevBtn').addEventListener('click', () => { currentSlide = (currentSlide - 1 + proceduresData.length) % proceduresData.length; updateCarousel(); });
+            document.getElementById('nextBtn').addEventListener('click', () => { currentSlide = (currentSlide + 1) % proceduresData.length; updateCarousel(); });
+
+            document.getElementById('proceduresButton').addEventListener('click', (e) => { e.preventDefault(); togglePopup('proceduresPopup', true); currentSlide = 0; updateCarousel(); });
+            document.getElementById('closeProceduresPopup').addEventListener('click', () => togglePopup('proceduresPopup', false));
+
+            // vCard
+            const vcardData = `BEGIN:VCARD\nVERSION:3.0\nFN:Twiggy Angel\nTITLE:Psicóloga Clínica\nTEL;TYPE=CELL:+573235027674\nEMAIL:twiggyangelpsicologa@gmail.com\nEND:VCARD`;
+            document.getElementById('saveContactButton').href = URL.createObjectURL(new Blob([vcardData], { type: 'text/vcard' }));
+        });
+    </script>
+</body>
+</html>
